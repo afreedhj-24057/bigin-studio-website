@@ -9,7 +9,7 @@ import ReleaseProvider from '@/components/ReleaseProvider';
 
 export const metadata: Metadata = {
   title: 'Bigin Studio — Your Bigin Development Workspace',
-  description: 'Bigin Studio is a macOS desktop workspace for the Bigin team: project setup, AI development kit provisioning, Git, the Lyte dev server and an integrated terminal in one window.',
+  description: 'Bigin Studio is a macOS desktop workspace for the Bigin team: project setup, multi-project tabs, Git, the Lyte dev server and an integrated terminal in one window.',
   icons: { icon: '/assets/images/bigin-logo.png' },
   other: { 'color-scheme': 'light dark' },
 };

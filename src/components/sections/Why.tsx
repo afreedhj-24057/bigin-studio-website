@@ -8,7 +8,7 @@ export default function Why() {
     <div className="section__head reveal">
       <p className="kicker">Why Bigin Studio</p>
       <h2 id="why-title">Replace the setup checklist with one guided workflow.</h2>
-      <p className="sub">Cloning, branching, AI tooling, dependencies, the dev server, an editor and a terminal — Bigin Studio brings them together so every team member starts from the same place.</p>
+      <p className="sub">Cloning, branching, dependencies, the dev server, an editor and a terminal — Bigin Studio brings them together so every team member starts from the same place.</p>
     </div>
     <div className="grid grid--5">
       <article className="card reveal">
@@ -19,12 +19,12 @@ export default function Why() {
       <article className="card reveal">
         <span className="icon"><svg className="ico"><use href="#i-layers"/></svg></span>
         <h3>Consistent environment</h3>
-        <p>One repeatable setup path gives everyone the same project layout and the same AI configuration.</p>
+        <p>One repeatable setup path gives everyone the same project layout and the same dependencies.</p>
       </article>
       <article className="card reveal">
         <span className="icon"><svg className="ico"><use href="#i-spark"/></svg></span>
-        <h3>AI development configuration</h3>
-        <p>The bundled AI development kit is installed automatically, with rules and skills for your coding tools.</p>
+        <h3>Multi-project workspace</h3>
+        <p>Open several projects in tabs, each with its own server, terminals and Git state, and jump between them from Home or the New Tab launcher.</p>
       </article>
       <article className="card reveal">
         <span className="icon"><svg className="ico"><use href="#i-branch"/></svg></span>

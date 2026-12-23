@@ -9,7 +9,7 @@ export default function Hero() {
   <div className="container hero__inner">
     <p className="eyebrow reveal"><span className="pill"><ReleaseVersion prefix="v" fallback="Coming soon" /></span> for macOS</p>
     <h1 id="hero-title" className="reveal">Your Bigin Development Workspace. <em className="grad">Simplified.</em></h1>
-    <p className="lead reveal">From setting up your Bigin project to managing Git, running your development server and configuring AI coding tools — everything you need to get started, in one workspace.</p>
+    <p className="lead reveal">From setting up your Bigin project to managing Git and running your development server across several projects — everything you need to get started, in one workspace.</p>
     <div className="hero__cta reveal">
       <a className="btn btn--primary btn--lg" href="#downloads"><svg className="ico" aria-hidden="true"><use href="#i-apple"/></svg>Download for Mac</a>
       <a className="btn btn--ghost btn--lg" href="#features">Explore Features</a>
@@ -26,7 +26,6 @@ export default function Hero() {
         </div>
         <div className="mock__head">
           <div className="mock__proj">
-            <span className="mock__back"><svg className="ico"><use href="#i-arrow"/></svg></span>
             <div>
               <div className="mock__name">my-feature-branch</div>
               <div className="mock__sub"><svg className="ico"><use href="#i-branch"/></svg>my-feature-branch<span className="sep"></span><svg className="ico"><use href="#i-folder"/></svg>~/Bigin Studio Projects/my-feature-branch</div>

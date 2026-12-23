@@ -23,12 +23,12 @@ export default function HowItWorks() {
       <li className="tstep reveal">
         <span className="tstep__num">03</span>
         <h3>Prepare</h3>
-        <p>Bigin Studio clones your project, installs AI development configuration and prepares Bower dependencies.</p>
+        <p>Bigin Studio clones or checks out your project, verifies <code>webapps/BiginClient</code> and installs Bower dependencies.</p>
       </li>
       <li className="tstep reveal">
         <span className="tstep__num">04</span>
         <h3>Develop</h3>
-        <p>Start the Lyte server, open your editor, use the terminal and manage Git.</p>
+        <p>Start the Lyte server, open your editor, use the terminal and manage Git, with several projects open in tabs.</p>
       </li>
     </ol>
   </div>

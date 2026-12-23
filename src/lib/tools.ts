@@ -25,7 +25,7 @@ export const TOOLS: Tool[] = [
     id: 'bigin-studio',
     name: 'Bigin Studio',
     description: 'macOS desktop workspace for the Bigin client team: project setup, Git, the Lyte dev server and an integrated terminal in one window.',
-    detailedDescription: 'Bigin Studio is a macOS desktop workspace for the Bigin client team. It brings project setup, AI development kit provisioning, Git, the Lyte dev server and an integrated terminal together in one window.',
+    detailedDescription: 'Bigin Studio is a macOS desktop workspace for the Bigin client team. It brings project setup, multi-project tabs, Git, the Lyte dev server and an integrated terminal together in one window.',
     usedFor: 'Setting up a Bigin project, managing Git, running the Lyte dev server and working in an integrated terminal from a single workspace.',
     helps: 'Gives every Bigin team member the same starting point, instead of a checklist of separate setup steps.',
     category: 'Workspace',
